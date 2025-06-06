@@ -1,4 +1,5 @@
-- You can use `build.sh` as follows to build the deb image for debian OS. Create the `build.sh` and then copy it to the linux kernel directory.
+- You can use `build.sh` as follows to build the deb image for debian OS.
+- Create the `build.sh` and then copy it to the linux kernel directory.
 ```bash
 #!/bin/bash
 set -x
