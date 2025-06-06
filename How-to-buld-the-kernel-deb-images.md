@@ -1,4 +1,4 @@
-- You can use build.sh as follows to build the deb image for debian OS.
+- You can use `build.sh` as follows to build the deb image for debian OS.
 ```bash
 #!/bin/bash
 set -x
