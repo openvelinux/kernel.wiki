@@ -1,4 +1,4 @@
-- You can use `build.sh` as follows to build the deb image for debian OS.
+- You can use `build.sh` as follows to build the deb image for debian OS. Create the `build.sh` and then copy it to the linux kernel directory.
 ```bash
 #!/bin/bash
 set -x
@@ -81,13 +81,13 @@ make deb-pkg                                    \
 ```
 
 
-- Build the `64k` deb images for aarch64
+- Go to linux kernel source directory and then checkout to the target branch. Build the `64k` deb images for aarch64:
 ```bash
 chmod +x build.sh
 BASE_PAGE="64k" ./build.sh "-j$(nproc)"
 ```
 
-- Build the `4k` deb images for aarch64 or amd64
+- Go to linux kernel source directory and then checkout to the target branch. Build the `4k` deb images for aarch64 or amd64:
 ```bash
 chmod +x build.sh
 ./build.sh "-j$(nproc)"
