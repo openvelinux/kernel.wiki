@@ -83,10 +83,12 @@ make deb-pkg                                    \
 
 - Build the 64k deb images for aarch64
 ```bash
+chmod +x build.sh
 BASE_PAGE="64k" ./build.sh "-j$(nproc)"
 ```
 
 - Build the deb images for aarch64 or amd64
 ```bash
+chmod +x build.sh
 ./build.sh "-j$(nproc)"
 ```
